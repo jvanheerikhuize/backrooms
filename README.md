@@ -167,3 +167,9 @@ The Backrooms is a collaborative internet mythos (much wiki content is CC-BY-SA)
 this game is an original work *inspired by* it. See
 **[context/goal.md §6](./context/goal.md)** for how each concept maps onto the
 game's mechanics.
+
+## Roadmap
+
+See [context/goal.md](context/goal.md) for the living design document tracking features, player-directed narrative growth, and atmosphere refinements.
+
+---
